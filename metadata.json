@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Aerospace Trajectory Lab \u0026 Wind Tunnel",
+  "description": "An AI-powered educational platform for aerospace engineering featuring a 3D digital wind tunnel and trajectory optimization using Gemini API and physics-accurate simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
